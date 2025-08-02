@@ -1,99 +1,114 @@
-# Hello Python CLI - Python命令行学习项目
+# macOS zsh Shell入门 - 现代终端技能学习项目
 
 ## 项目简介
 
-这是一个专门为Python初学者设计的CLI（命令行界面）学习项目。通过实践"在CLI环境中学Python"的理念，帮助初学者：
+这是一个专门为macOS用户设计的zsh Shell入门学习项目。通过实践"以Python为案例学习Shell"的理念，帮助初学者：
 
-- 掌握CLI基础操作，消除对"黑屏"的恐惧
-- 理解CLI在现代AI工具中的核心地位  
-- 学会用Python实践CLI技能
-- 建立完整的开发工作流程意识
+- 掌握macOS终端和zsh Shell基础操作，消除对"黑屏"的恐惧
+- 理解Shell在现代AI工具和开发工作流中的核心地位  
+- 学会用Python脚本练习和巩固Shell技能
+- 建立高效的macOS开发环境和工作流程意识
 
-## 为什么要先学CLI？
+## 为什么要学习zsh Shell？
 
-### 现代AI工具都基于CLI
+### 现代AI工具都依赖终端
 - **GitHub Copilot CLI**：终端中的AI代码助手
 - **Claude Code**、**Gemini CLI**：命令行AI工具
-- **AI IDE**：AI配对编程工具，需要频繁调用和查看终端
+- **AI IDE**：AI配对编程工具，频繁调用终端执行命令
+- **ChatGPT CLI**、**OpenAI CLI**：AI服务的命令行接口
 
-不会CLI，就无法使用这些前沿的AI编程工具。
+不会Shell操作，就无法高效使用这些前沿的AI开发工具。
 
-### AI经常生成CLI命令
-当你问AI"如何安装Python包"时，它会说：
-```bash
+### zsh是macOS的默认Shell
+macOS从Catalina开始默认使用zsh Shell，它相比传统bash有诸多优势：
+- **智能自动补全**：更强大的Tab补全功能
+- **丰富的插件生态**：oh-my-zsh等插件系统
+- **更好的历史记录**：历史命令搜索和管理
+- **主题定制**：美观的提示符和配色
+
+### AI经常生成Shell命令
+当你问AI"如何管理Python环境"时，它会说：
+```zsh
+brew install python
 pip install pandas
 python script.py
 ```
-不懂CLI，就无法执行AI的建议。
+不懂Shell，就无法执行AI的建议，更无法理解命令的含义。
 
 ## 项目结构
 
 ```
-hello-python-cli/
+macOS-zsh-shell-intro/
 ├── README.md              # 项目说明文档
-├── hello.py               # 第一个Python程序（带详细注释）
-├── chapter1-cli-python-basics.md  # CLI+Python基础教程
-├── homework.md            # 课后练习作业
-├── why python.md          # 为什么选择Python
+├── hello.py               # Shell练习用的Python脚本（带详细注释）
+├── chapter1-zsh-shell-basics.md  # zsh Shell基础教程
+├── homework.md            # Shell技能练习作业
+├── why-learn-shell.md     # 为什么要学习Shell
 ├── ai-demo-plans.md       # AI工具演示计划
-├── requirements.txt       # Python依赖管理
+├── requirements.txt       # Python依赖管理（练习用）
 ├── .gitignore            # Git忽略文件配置
-└── examples/             # 示例代码目录
-    ├── section4/         # 第4小节示例
-    ├── section5/         # 第5小节示例
-    ├── section6/         # 第6小节示例
-    └── section7/         # 第7小节示例
+└── examples/             # Shell和Python练习示例
+    ├── section4/         # Shell文件管理练习
+    ├── section5/         # Shell脚本编写练习
+    ├── section6/         # 环境变量和PATH练习
+    └── section7/         # zsh高级功能练习
 ```
 
 ## 快速开始
 
-### 1. 克隆项目
-```bash
+### 1. 克隆项目到本地
+```zsh
 git clone <repository-url>
-cd hello-python-cli
+cd macOS-zsh-shell-intro
 ```
 
-### 2. 运行第一个Python程序
-```bash
+### 2. 熟悉zsh Shell环境
+```zsh
+# 查看当前Shell版本
+echo $SHELL
+zsh --version
+
+# 运行练习用的Python脚本，观察Shell如何执行命令
 python hello.py
 ```
 
-你将看到：
-- 当前使用的Python解释器路径
-- 当前工作目录
-- 启动参数
-- "hello world"问候语
+你将通过这个Python脚本学到：
+- 如何在Shell中执行Python脚本
+- Shell如何传递参数给程序
+- 当前Shell的工作目录概念
+- Shell环境变量的基本概念
 
-### 3. 开始学习
-阅读 `chapter1-cli-python-basics.md` 开始系统性学习CLI基础和Python编程。
+### 3. 开始Shell学习之旅
+阅读 `chapter1-zsh-shell-basics.md` 开始系统性学习zsh Shell基础和实用技巧。
 
 ## 学习路径
 
-### 阶段1：CLI基础（小节1-3）
-1. **认识终端** - 消除恐惧，理解CLI的重要性
-2. **文件导航** - pwd、ls、cd命令掌握
-3. **文件操作** - mkdir、touch、rm命令掌握
+### 阶段1：zsh Shell基础（小节1-3）
+1. **认识macOS终端和zsh** - 消除恐惧，理解Shell的重要性
+2. **Shell导航和文件操作** - pwd、ls、cd、mkdir、rm等命令掌握
+3. **zsh特色功能** - 自动补全、历史记录、别名设置
 
-### 阶段2：Python实践CLI（小节4-6）  
-4. **创建Python文件** - 练习文件操作
-5. **编写Python代码** - 练习文件编辑
-6. **运行Python脚本** - 练习程序执行
+### 阶段2：Shell实践技能（小节4-6）  
+4. **文件管理实践** - 用Python文件练习Shell文件操作
+5. **Shell脚本入门** - 编写简单的Shell脚本
+6. **环境配置管理** - PATH、环境变量、.zshrc配置
 
-### 阶段3：综合应用（小节7）
-7. **完整项目流程** - 验证CLI技能
+### 阶段3：zsh高级技巧（小节7）
+7. **zsh定制优化** - 插件安装、主题配置、高效工作流
 
 ## 学习方法：先手动，后AI
 
 每个小节都遵循：
-1. **手动操作** - 理解原理
-2. **AI演示** - 体验效率  
-3. **对比思考** - 了解AI做了哪些事情
+1. **手动Shell操作** - 理解Shell命令原理
+2. **AI工具演示** - 体验AI辅助Shell操作的效率  
+3. **对比思考** - 了解AI如何优化Shell工作流
 
 ## 环境要求
 
-- Python 3.6+
-- 支持CLI的操作系统（Windows/macOS/Linux）
-- 文本编辑器（推荐VS Code、nano等）
+- **macOS系统**（Catalina 10.15+，默认zsh Shell）
+- **Python 3.6+**（用于练习Shell脚本执行）
+- **文本编辑器**（推荐VS Code、nano、vim等）
+- **可选**：Homebrew包管理器（用于安装开发工具）
 
 ## 贡献指南
 
@@ -105,6 +120,11 @@ MIT License
 
 ---
 
-**记住**：CLI + Python 的整合学习虽然一开始可能感觉有挑战，但这正是成为"AI驾驭者"的必经之路。每一个命令、每一行代码，都在为你未来高效使用AI工具打下坚实的基础。
+**记住**：掌握zsh Shell虽然一开始可能感觉有挑战，但这正是成为"现代开发者"和"AI工具高手"的必经之路。每一个Shell命令、每一次终端操作，都在为你未来高效的开发工作流和AI工具使用打下坚实的基础。
 
-准备好开始这段"从命令行小白到AI驾驭者"的精彩旅程了吗？
+在AI时代，那些熟练掌握Shell的开发者能够：
+- 更快地理解和执行AI生成的命令
+- 更高效地管理开发环境和项目
+- 更灵活地使用各种AI开发工具
+
+准备好开始这段"从终端小白到Shell高手"的精彩旅程了吗？
